@@ -45,4 +45,6 @@ On the device side, one button is one action: send the focus key, wait about 200
 
 Idle delay in milliseconds, open on load, and a debug mode that logs every keystroke and resolution to the console with a badge on the widget. All per client.
 
-Built and Vibed with AI.
+Built and Vibed with AI...cries in the corner and puts the AI on it's skin as the code fails to work again.
+
+Please let the Vibe Coding requests go away! *cries*
